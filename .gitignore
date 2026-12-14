@@ -1,0 +1,24 @@
+# Segredos e configuração local (nunca versionar)
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# .NET
+bin/
+obj/
+*.user
+
+# azd (guarda estado e valores locais do ambiente)
+.azure/
+
+# Sistema e editores
+.DS_Store
+*Zone.Identifier

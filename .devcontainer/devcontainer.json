@@ -1,0 +1,40 @@
+{
+  // Ambiente de desenvolvimento do projeto de portfólio.
+  // Tudo o que o projeto precisa para rodar está declarado aqui (passo 3)
+  // ou nos arquivos de versão na raiz do repositório (passo 2).
+  "name": "portfolio-agente-azure",
+  "image": "mcr.microsoft.com/devcontainers/base:noble",
+
+  "features": {
+    // Azure CLI + Bicep. Para fixar a versão do CLI, adicione "version": "x.y.z".
+    "ghcr.io/devcontainers/features/azure-cli:1": {
+      "installBicep": true
+    },
+    // Azure Developer CLI (azd). "latest" muda com o tempo: veja o passo 7.
+    "ghcr.io/azure/azure-dev/azd:latest": {},
+    // .NET 10 (LTS). A versão exata do SDK é decidida pelo global.json.
+    "ghcr.io/devcontainers/features/dotnet:2": {
+      "version": "10.0"
+    },
+    // Python. Mantenha igual ao .python-version.
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.12"
+    },
+    // Docker dentro do contêiner, para buildar a imagem da API (fase 5).
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-azuretools.vscode-bicep",
+        "ms-azuretools.azure-dev",
+        "ms-dotnettools.csdevkit",
+        "ms-python.python"
+      ]
+    }
+  }
+}

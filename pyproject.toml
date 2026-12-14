@@ -1,0 +1,9 @@
+[project]
+name = "portfolio-agente"
+version = "0.1.0"
+description = "Agente com RAG no Azure (projeto de portfólio)"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[dependency-groups]
+dev = []
